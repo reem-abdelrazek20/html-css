@@ -1,0 +1,172 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Badeen+Display&family=Changa:wght@200..800&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Kufi+Arabic:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap');
+body {
+  background: white;
+  margin: 0;
+  padding: 0;
+  font-family: "Red Hat Text", sans-serif;
+;
+}
+
+/* الخلفية */
+main {
+  background: url(../resources/background-image@2x.png);
+  background-size: cover;
+  background-position: center;
+  height: 120px;  
+ 
+ 
+}
+
+/* عنوان */
+.title {
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  margin: 0;
+}
+.flex{  display: flex;
+justify-content: center;
+margin-top: 20px;}
+
+
+/* الكارد */
+.the-box {
+  display: flex;
+  background-color: white;
+  width: 900px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.25);
+}
+
+/* الجزء الشمال */
+.lift {
+  width: 60%;
+  background-color: #D2D5DA;
+  padding: 20px;
+}
+
+/* الجزء اليمين */
+.right {
+
+  padding: 30px;
+}
+.item{
+    display: flex;
+    align-items: center;
+}
+.title-price{
+    display: flex;
+gap: 200px;
+
+    align-items: center;
+}
+.item .img{
+border-radius: 20px;
+width: 120px;
+height: 100px;
+background-color: white;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+margin: 10px;
+
+}
+.item p{ 
+  font-weight: 900;
+ font-size: 15px;
+}
+
+.item .title-price .type {
+    font-weight: 300;
+    margin-top: -15px;
+}
+
+.item .count{
+display: flex;
+       justify-content: space-between;
+    align-items: center;
+    margin-top: -15px;
+}
+
+/* فورم */
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #444;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Flex داخل الفورم */
+.box {
+  display: flex;
+  gap: 20px;
+}
+
+.box > * {
+  flex: 1;
+}
+
+/* زرار الإرسال */
+.submit {
+  width: 100%;
+  color: white;
+  background: #1D1D1F;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.total-form{
+  display: flex;
+}
+.total-box div{margin-left: 3px;
+}
+.total-box  div  div{
+    display: flex;
+    margin-top: -17px;
+    /* gap: 13px; */
+    align-items: center;
+    align-content: space-around;
+    justify-content: space-between;
+}
+.total-box  div  div{
+  font-weight: 800;
+}
+
+/* Author info */
+.author-info {
+  display: block;
+  text-align: center;
+  margin: 40px 0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 950px) {
+  .the-box {
+    flex-direction: column;
+    width: 95%;
+    margin-top: -60px; /* أقل ارتفاع للكارد */
+  }
+
+  .lift, .right {
+    width: 100%;
+  }
+
+  .box {
+    flex-direction: column;
+  }
+}
